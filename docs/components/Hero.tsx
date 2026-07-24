@@ -4,7 +4,7 @@ import teams from "../public/teams.json";
 export const Hero = () => {
   // `image` is the pre-resized render (700x700); `shipImage` is the 3000x2600
   // original, which costs 31MB of decoded bitmap each to paint a 48px sprite.
-  const [images] = useState<string[]>(teams.map((t) => t.image));
+  const [images] = useState<string[]>(teams.map((t) => t.shipImage));
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
