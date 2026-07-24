@@ -4,7 +4,7 @@
     "name": "Astroblock",
     "description": "The astroblock fighter ship for Astro Fleet equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/astroblock?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/base.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreidfxdxrl5bqnxe6hfmopop4fktmq6os5oyai4yuuvzjy7nba7zzdi",
     "team": {
       "type": "farcaster_channel",
       "value": "astroblock"
@@ -16,7 +16,7 @@
     "name": "Degen",
     "description": "The degen fighter ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/degen?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/degen.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreiew63xut6pyq6w73hm4lutmpd4cun7wx7qnz6szpi457eqamjxd3y",
     "team": {
       "type": "farcaster_channel",
       "value": "degen"
@@ -28,7 +28,7 @@
     "name": "Yellow",
     "description": "The yellow ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/yellow?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/yellow.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreieuodmxri24rpojtw5md43lqbggbmal4gmnmys6gjlzfg33q2p27u",
     "team": {
       "type": "farcaster_channel",
       "value": "yellow"
@@ -40,7 +40,7 @@
     "name": "Super",
     "description": "The super ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/super?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/super.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreicxvk7mz6yrq2tlncjpyjgjrfizko4ujjelwrxxoaj27f2hjwnjii",
     "team": {
       "type": "farcaster_channel",
       "value": "super"
@@ -52,7 +52,7 @@
     "name": "Rainbow",
     "description": "The rainbow ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/rainbow?size=602",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/13-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreign5tymcs24qgemrvirvkjnfxs44qm3spdgtely3anreqrndrxtzq",
     "team": {
       "type": "farcaster_channel",
       "value": "rainbow"
@@ -64,7 +64,7 @@
     "name": "Superfluid",
     "description": "The Superfluid ship harnesses revolutionary continuous-flow energy technology, allowing it to maintain a constant stream of power to its systems. This unique capability enables uninterrupted shield regeneration and sustained weapon fire, making it highly efficient in prolonged engagements despite its compact size.",
     "image": "https://app.astroblock.xyz/api/images/ship/superfluid?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/superfluid.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreiebhlpkch273foj2kqnnjp5pucwlxyyopdppwrqpk73i6lyrfenz4",
     "team": {
       "type": "farcaster_channel",
       "value": "superfluid"
@@ -76,7 +76,7 @@
     "name": "Anon",
     "description": "The anon ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/anon?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/anon.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreihiux7c7sbyyzajfazuvg2zawo4bjlttcdmwetgco3wc3lob2i3ii",
     "team": {
       "type": "farcaster_channel",
       "value": ""
@@ -88,7 +88,7 @@
     "name": "Aave",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/aave?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/16-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreigzasazamxhjsanzgomnawobeuaalvejf3a67myyubikhf23j6ffe",
     "team": {
       "type": "farcaster_channel",
       "value": "aave"
@@ -100,7 +100,7 @@
     "name": "Morpho",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/morpho?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/17-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreicx7nbdfc4w7yhbjuzzh42u3xc77ay5w32pahw3ajibhtbztgenry",
     "team": {
       "type": "farcaster_channel",
       "value": "morpho"
@@ -112,7 +112,7 @@
     "name": "Unichain",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/unichain?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/18-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreifubtr5kq4woxdauyy3qgtwjkxi4lrgv3e535rf4rmh5emst7z4da",
     "team": {
       "type": "farcaster_channel",
       "value": "unichain"
@@ -124,7 +124,7 @@
     "name": "Optimism",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/optimism?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/19-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreiffv4k76lmp4l36lxaka3nacsmbnc3ism6ygxeyyy7e747boald7m",
     "team": {
       "type": "farcaster_channel",
       "value": "optimism"
@@ -136,7 +136,7 @@
     "name": "Moxie",
     "description": "The moxie ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/moxie?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/moxie.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreih3f3q3wj2vdjihozf6xdg77snvofmfoj5zuovhh6hfwhdpoc23p4",
     "team": {
       "type": "farcaster_channel",
       "value": "moxie"
@@ -148,7 +148,7 @@
     "name": "Ethereum Foundation",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/ethereum%20foundation?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/20-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreibp4i52he4b46uiiggkrktupmh6zcx5jumdmtzrulflgquh7q2nf4",
     "team": {
       "type": "farcaster_channel",
       "value": "ethereum"
@@ -160,7 +160,7 @@
     "name": "Privy",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/privy?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/21-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreidjn6ogue6ljtpeiyfudjdtmla2aeupxrf4mmwndz77lgwjakwrwm",
     "team": {
       "type": "farcaster_channel",
       "value": "privy"
@@ -172,7 +172,7 @@
     "name": "Safe",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/safe?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/22-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreiftv5umwwadxxstj4xnsoumgohribx6dy3mqzdlrnnj2geujas3oe",
     "team": {
       "type": "farcaster_channel",
       "value": "safe"
@@ -184,7 +184,7 @@
     "name": "Lido",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/lido?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/23-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreigdgdjtujhzwhz26cvqohndehf4pmvuwpmu5qzowrsnwm4uh7wa4a",
     "team": {
       "type": "farcaster_channel",
       "value": "lido"
@@ -196,7 +196,7 @@
     "name": "Bankless",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/bankless?size=602",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/24-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreihchgyghcbqt4ymkrltxfg7bnj2tye4ek7netcydyremadf2pcxay",
     "team": {
       "type": "farcaster_channel",
       "value": "bankless"
@@ -208,7 +208,7 @@
     "name": "Celo",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/celo?size=601",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/25-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreiafj4iyhjagvojifjdjgnthtio4n3xnnt4sq34lzx54wtm2mdnoh4",
     "team": {
       "type": "farcaster_channel",
       "value": "celo"
@@ -220,7 +220,7 @@
     "name": "LayerZero",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/layerzero?size=602",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/26-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreib4xgcfagt25mucwoja6jxftva3wiumdfdvwugvfuw5gbjovbywuu",
     "team": {
       "type": "farcaster_channel",
       "value": "layerzero"
@@ -232,7 +232,7 @@
     "name": "Blockscout",
     "description": "",
     "image": "https://app.astroblock.xyz/api/images/ship/blockscout?size=603",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/teams/27-ship.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreie226yhliyhpy2vljwdqoq6ylq5kzv63o74mr4q6cazs2k23j7znm",
     "team": {
       "type": "farcaster_channel",
       "value": "blockscout"
@@ -244,7 +244,7 @@
     "name": "Clanker",
     "description": "The clanker ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/clanker?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/clanker.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreigtyro5q5kmtf6brfxvwov5hg5adajscrr7iuprhwf35v252jiiam",
     "team": {
       "type": "farcaster_channel",
       "value": "clanker"
@@ -256,7 +256,7 @@
     "name": "Higher",
     "description": "The higher ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/higher?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/higher.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreibhu6lflgiqwx3whobx5pqku4k7jebnrf6vvuzygfzo2jyyp5hvva",
     "team": {
       "type": "farcaster_channel",
       "value": "higher"
@@ -268,7 +268,7 @@
     "name": "Build",
     "description": "The build ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/build?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/build.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreies6apnwc2o42mbvmqeprqxanu2ssvremj5m3jsu7xy5qn7zlvlce",
     "team": {
       "type": "farcaster_channel",
       "value": "build"
@@ -280,7 +280,7 @@
     "name": "Zora",
     "description": "The zora ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/zora?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/zora.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreig75bds5r4brjid6tzsyyo2gto7xr637nvdfzb4el7emuwr6iojni",
     "team": {
       "type": "farcaster_channel",
       "value": "zora"
@@ -292,7 +292,7 @@
     "name": "Ted",
     "description": "The ted ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/ted?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/ted.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreichkuu5zfvfjb7xe42jpid2s6bxjt73ja6b5au5zks6ojne6qkxou",
     "team": {
       "type": "farcaster_account",
       "value": "ted"
@@ -304,7 +304,7 @@
     "name": "Dwr",
     "description": "The dwr normandy ship for Astro Fleet, equipped with a laser cannon and a shield generator. It is the smallest and cheapest ship in the fleet.",
     "image": "https://app.astroblock.xyz/api/images/ship/dwr?size=600",
-    "shipImage": "https://74uo5vxwtwd6nfci.public.blob.vercel-storage.com/ship/dwr.png",
+    "shipImage": "https://ipfs-gateway.econome.studio/ipfs/bafkreigflm4irlkxoqwnlqeocflha5rwgph7psroupgqw3bd3bvwekvgku",
     "team": {
       "type": "farcaster_account",
       "value": "dwr"
