@@ -2,7 +2,9 @@ import { useEffect, useState } from "react";
 import teams from "../public/teams.json";
 
 export const Hero = () => {
-  const [images] = useState<string[]>(teams.map((t) => t.shipImage));
+  // `image` is the pre-resized render (700x700); `shipImage` is the 3000x2600
+  // original, which costs 31MB of decoded bitmap each to paint a 48px sprite.
+  const [images] = useState<string[]>(teams.map((t) => t.image));
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -54,6 +56,9 @@ export const Hero = () => {
               <img
                 src={image}
                 alt={`Ship ${index + 1}`}
+                width={48}
+                height={48}
+                decoding="async"
                 className="w-full h-full object-contain rotate-90 hover:opacity-100 transition-opacity"
               />
             </div>
