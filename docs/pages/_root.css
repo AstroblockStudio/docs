@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Vocs 2 dropped the `font: { google: 'Roboto' }` config option, so the family
+   is loaded here instead. @fontsource serves it from our own origin rather than
+   Google's CDN, which drops a third-party connection from every page load. */
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "@fontsource/roboto/700.css";
+
+:root {
+  --vocs-font-family: "Roboto", sans-serif;
+}
+
+button.primary {
+  @apply bg-blue-500 text-white rounded-none;
+}
+
+/* Generic animated crossing ships */
+@keyframes crossLeft {
+  0% { transform: translateX(-100px); }
+  100% { transform: translateX(calc(100vw + 100px)); }
+}
+
+/*
+ * Each ship carries three unitless randoms as custom properties (see Hero.tsx).
+ * Deriving the lane and timing here rather than in JS keeps the breakpoint
+ * difference in a media query, so changing size needs no resize listener.
+ */
+.ship {
+  top: calc(var(--ship-lane) * 90%);
+  animation: crossLeft linear infinite;
+  animation-duration: calc(15s + var(--ship-speed) * 12s);
+  animation-delay: calc(var(--ship-delay) * -10s);
+}
+
+@media (width < 768px) {
+  .ship {
+    animation-duration: calc(6s + var(--ship-speed) * 4s);
+  }
+}
+
+/* 26 objects in permanent motion is a lot to put in front of someone who has
+   asked for less of it. Park the fleet across the panel instead. */
+@media (prefers-reduced-motion: reduce) {
+  .ship {
+    animation: none;
+    transform: translateX(calc(var(--ship-speed) * 90vw));
+  }
+}

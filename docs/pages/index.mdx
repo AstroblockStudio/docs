@@ -1,13 +1,12 @@
 ---
-layout: landing
-content:
-  width: 100%
+layout: minimal
+showAskAi: false
+showLogo: false
 ---
 
-import '../styles.css'
 import 'katex/dist/katex.min.css';
 
-import { HomePage, Button } from 'vocs/components'
+import { HomePage } from 'vocs'
 import { Hero } from '../components/Hero'
 import { Title } from '../components/Title'
 
@@ -16,7 +15,7 @@ import { Title } from '../components/Title'
   <Title />
   <HomePage.Description>The onchain galaxy</HomePage.Description>
   <HomePage.Buttons>
-    <Button href="/what-is-astroblock">What is Astroblock?</Button>
+    <HomePage.Button href="/what-is-astroblock" variant="accent">What is Astroblock?</HomePage.Button>
     <HomePage.Button className="primary" href="https://github.com/AstroblockStudio">GitHub</HomePage.Button>
   </HomePage.Buttons>
 </HomePage.Root>

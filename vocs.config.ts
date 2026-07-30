@@ -1,16 +1,22 @@
-import { defineConfig } from "vocs";
+import { defineConfig } from "vocs/config";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 
 export default defineConfig({
+  // Vocs 2 reads pages from `{srcDir}/pages` and defaults srcDir to `src`.
+  // Pointing it at `docs` keeps this project's existing `docs/pages` layout.
+  srcDir: "docs",
+  // Vocs 2 would otherwise build to `./dist`; keep the published output path
+  // that the deploy already expects.
+  outDir: "docs/dist",
+  // Vocs 2 defaults to `dynamic` (a Node server). Vocs 1 emitted a static site,
+  // so stay static — nothing here needs a server at request time.
+  renderStrategy: "full-static",
   title: "Astroblock Documentation",
   description: "The onchain galaxy",
   logoUrl: "https://app.astroblock.xyz/logo.png",
   ogImageUrl:
     "https://vocs.dev/api/og?logo=https://docs.astroblock.xyz/logo.png&title=%title&description=%description",
-  font: {
-    google: "Roboto",
-  },
   markdown: {
     remarkPlugins: [remarkMath],
     rehypePlugins: [rehypeKatex],
@@ -88,7 +94,9 @@ export default defineConfig({
       link: "https://x.com/astroblockxyz",
     },
     {
-      icon: "warpcast",
+      // Vocs 2 renamed this icon from `warpcast`; the old name resolves to an
+      // undefined component and takes down every page that renders socials.
+      icon: "farcaster",
       link: "https://farcaster.xyz/~/channel/astroblock",
     },
     {
