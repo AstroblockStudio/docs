@@ -2,9 +2,11 @@ import { useEffect, useState } from "react";
 import teams from "../public/teams.json";
 
 export const Hero = () => {
-  // `image` is the pre-resized render (700x700); `shipImage` is the 3000x2600
-  // original, which costs 31MB of decoded bitmap each to paint a 48px sprite.
-  const [images] = useState<string[]>(teams.map((t) => t.shipImage));
+  // Use `image` (the server-resized 700x700 render, ~2MB decoded each) rather
+  // than `shipImage` (the 3000x2600 IPFS original, ~31MB decoded each). Painting
+  // 26 originals into a 48px sprite queued ~811MB of decode work on a fresh
+  // load, so ships popped in one-by-one mid-flight. `image` cuts that to ~51MB.
+  const [images] = useState<string[]>(teams.map((t) => t.image));
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
